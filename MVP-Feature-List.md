@@ -16,6 +16,11 @@
 * A logged in user can edit their own review.
 * A logged in user can delete their own review.
 
+# Four Full Features
+## Orders
+## Favorites
+
+# Bonus Features
 ## Orders (Bonus)
 ## Favorites (Bonus)
 ## AWS Upload (Bonus)
@@ -23,7 +28,3 @@
 ## Google Maps (Bonus)
 ## Direct messaging (Bonus)
 ## User/host profiles (Bonus)
-
-# Four Full Features
-## Orders
-## Favorites

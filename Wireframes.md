@@ -12,7 +12,6 @@
 
 # E-pal Listing Page
 ![image](https://user-images.githubusercontent.com/92352042/162916665-6293729a-c265-443a-970a-99e21acab99a.png)
-![image](https://user-images.githubusercontent.com/92352042/162916754-1b34fc0e-0e8a-4fd0-bc3f-3d0a9ffeb2e0.png)
 ![image](https://user-images.githubusercontent.com/92352042/162916774-fc039c70-1d6f-4a74-944e-d4fd0e36d8d8.png)
 ![image](https://user-images.githubusercontent.com/92352042/162916901-8dc00509-5809-440e-8784-87b52f7c6cb6.png)
 
@@ -22,6 +21,9 @@
 
 # Reviews
 ![image](https://user-images.githubusercontent.com/92352042/162916818-2d864bd1-281c-479c-b4c2-0c23f1922f4a.png)
+
+# Orders
+![image](https://user-images.githubusercontent.com/92352042/162916754-1b34fc0e-0e8a-4fd0-bc3f-3d0a9ffeb2e0.png)
 
 # Google maps (Bonus)
 ![image](https://user-images.githubusercontent.com/92352042/162916865-f26baec8-8c78-4ab9-acef-a83a615e030d.png)

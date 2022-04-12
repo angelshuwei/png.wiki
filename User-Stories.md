@@ -14,3 +14,11 @@
 * R: I would like for myself and others to be able to see my review.
 * U: I would like to be able to edit my review accordingly.
 * D: I would like to be able to delete my review.
+
+# Orders (bonus)
+# Favorites (Bonus)
+# AWS Upload (Bonus)
+# Search (Bonus)
+# Google Maps (Bonus)
+# Direct messaging (Bonus)
+# User/host profiles (Bonus)

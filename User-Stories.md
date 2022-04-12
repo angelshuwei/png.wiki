@@ -15,7 +15,7 @@
 * U: I would like to be able to edit my review accordingly.
 * D: I would like to be able to delete my review.
 
-# Orders (bonus)
+# Orders (Bonus)
 # Favorites (Bonus)
 # AWS Upload (Bonus)
 # Search (Bonus)

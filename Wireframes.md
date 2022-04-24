@@ -1,26 +1,27 @@
 # Splash Page
-![image](https://user-images.githubusercontent.com/92352042/162915977-dd8b878b-c967-4493-9683-d1da32de064b.png)
+![image](https://user-images.githubusercontent.com/92352042/165001969-e7d644e9-e168-4144-84d3-379e4dfcfba0.png)
 
 # Login Page
-![image](https://user-images.githubusercontent.com/92352042/162916084-ddb1b85a-0412-4e3a-8112-5ddf597d9292.png)
+![image](https://user-images.githubusercontent.com/92352042/165001975-14ed20ca-a731-4f8b-b07e-2742fdf5512b.png)
 
 # Signup Page
-![image](https://user-images.githubusercontent.com/92352042/162916415-626d3d7b-4656-4fca-b7df-fd5622e081fa.png)
+![image](https://user-images.githubusercontent.com/92352042/165001983-cfb614ca-a4d5-4144-bb18-f1bddadfd7cb.png)
 
 # E-pal All Listings Page
-![image](https://user-images.githubusercontent.com/92352042/162916499-113c541b-6417-48a4-8256-0bb65e71ec27.png)
+![image](https://user-images.githubusercontent.com/92352042/165001998-a245f1ab-e293-4484-86c5-875c193a4e1e.png)
 
 # E-pal Listing Page
-![image](https://user-images.githubusercontent.com/92352042/162916665-6293729a-c265-443a-970a-99e21acab99a.png)
-![image](https://user-images.githubusercontent.com/92352042/162916774-fc039c70-1d6f-4a74-944e-d4fd0e36d8d8.png)
-![image](https://user-images.githubusercontent.com/92352042/162916901-8dc00509-5809-440e-8784-87b52f7c6cb6.png)
+![image](https://user-images.githubusercontent.com/92352042/165002009-96cb11cb-0a01-4f68-b5a9-52e3883e934a.png)
+![image](https://user-images.githubusercontent.com/92352042/165002030-7207262e-40dc-4f10-af1e-3aad2ec7ed54.png)
 
 # Create E-pal Listing Page
-* Will try to recreate, but might have to modify so that all fields are in one page
-![image](https://user-images.githubusercontent.com/92352042/162917423-c3900c24-233e-4d97-8441-96ba3a214cd6.png)
+![image](https://user-images.githubusercontent.com/92352042/165002039-16895fe3-9bc5-4d38-be16-83c69e80ac78.png)
+![image](https://user-images.githubusercontent.com/92352042/165002045-cbcd496c-1257-4e9a-9ebd-6b4392cc0eeb.png)
+![image](https://user-images.githubusercontent.com/92352042/165002054-686eca89-a291-4b0d-9372-b00608ef03ee.png)
+
 
 # Reviews
-![image](https://user-images.githubusercontent.com/92352042/162916818-2d864bd1-281c-479c-b4c2-0c23f1922f4a.png)
+![image](https://user-images.githubusercontent.com/92352042/165002033-d489718e-67cd-48eb-8c69-68fb185f0982.png)
 
 # Orders
 ![image](https://user-images.githubusercontent.com/92352042/162916754-1b34fc0e-0e8a-4fd0-bc3f-3d0a9ffeb2e0.png)
